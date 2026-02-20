@@ -1,0 +1,101 @@
+2026-02-20 19:09:39 - root - INFO - ============================================================
+2026-02-20 19:09:39 - root - INFO - Trading Bot CLI Started
+2026-02-20 19:09:39 - root - INFO - ============================================================
+2026-02-20 19:10:26 - root - INFO - ============================================================
+2026-02-20 19:10:26 - root - INFO - Trading Bot CLI Started
+2026-02-20 19:10:26 - root - INFO - ============================================================
+2026-02-20 19:10:34 - root - INFO - ============================================================
+2026-02-20 19:10:34 - root - INFO - Trading Bot CLI Started
+2026-02-20 19:10:34 - root - INFO - ============================================================
+2026-02-20 21:30:01 - root - INFO - ============================================================
+2026-02-20 21:30:01 - root - INFO - Trading Bot CLI Started
+2026-02-20 21:30:01 - root - INFO - ============================================================
+2026-02-20 21:30:01 - bot.client - INFO - Binance client initialised. Base URL: https://testnet.binancefuture.com
+2026-02-20 21:30:01 - bot.client - INFO - Fetching account information
+2026-02-20 21:30:01 - bot.client - DEBUG - GET request to: https://testnet.binancefuture.com/fapi/v2/account?timestamp=1771603201180&recvWindow=5000&signature=acaeb075a8f7dce9f8d6bd9da1907d44bfddc0a0dcca97af0f11a9d6243a0546
+2026-02-20 21:30:01 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-02-20 21:30:01 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "GET /fapi/v2/account?timestamp=1771603201180&recvWindow=5000&signature=acaeb075a8f7dce9f8d6bd9da1907d44bfddc0a0dcca97af0f11a9d6243a0546 HTTP/1.1" 401 69
+2026-02-20 21:30:01 - bot.client - DEBUG - Response status: 401
+2026-02-20 21:30:01 - bot.client - ERROR - Authentication failed: Invalid API credentials
+2026-02-20 21:30:01 - root - ERROR - Failed to fetch account info: Invalid API credentials
+2026-02-20 21:42:43 - root - INFO - ============================================================
+2026-02-20 21:42:43 - root - INFO - Trading Bot CLI Started
+2026-02-20 21:42:43 - root - INFO - ============================================================
+2026-02-20 21:42:43 - bot.client - INFO - Binance client initialised. Base URL: https://testnet.binancefuture.com
+2026-02-20 21:42:43 - bot.client - INFO - Fetching account information
+2026-02-20 21:42:43 - bot.client - DEBUG - GET request to: https://testnet.binancefuture.com/fapi/v2/account?timestamp=1771603963404&recvWindow=5000&signature=f0fcf6bd493538c2798960ffd7d0001767e8ec8d844cbeca214e5185bdd2a724
+2026-02-20 21:42:43 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-02-20 21:42:44 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "GET /fapi/v2/account?timestamp=1771603963404&recvWindow=5000&signature=f0fcf6bd493538c2798960ffd7d0001767e8ec8d844cbeca214e5185bdd2a724 HTTP/1.1" 200 None
+2026-02-20 21:42:44 - bot.client - DEBUG - Response status: 200
+2026-02-20 21:42:44 - bot.client - DEBUG - Successful response received
+2026-02-20 21:42:44 - root - INFO - Account info retrieved successfully
+2026-02-20 21:42:53 - root - INFO - ============================================================
+2026-02-20 21:42:53 - root - INFO - Trading Bot CLI Started
+2026-02-20 21:42:53 - root - INFO - ============================================================
+2026-02-20 21:43:09 - bot.client - INFO - Binance client initialised. Base URL: https://testnet.binancefuture.com
+2026-02-20 21:43:09 - bot.validators - DEBUG - Order type validated: MARKET
+2026-02-20 21:43:09 - bot.validators - DEBUG - Symbol validated: BTCUSDT
+2026-02-20 21:43:09 - bot.validators - DEBUG - Side validated: BUY
+2026-02-20 21:43:09 - bot.validators - DEBUG - Quantity validated: 0.001
+2026-02-20 21:43:09 - bot.orders - INFO - Order validation passed: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-20 21:43:09 - bot.client - INFO - Placing MARKET BUY order: BTCUSDT × 0.001
+2026-02-20 21:43:09 - bot.client - DEBUG - Order parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-20 21:43:09 - bot.client - DEBUG - POST request to: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771603989518&recvWindow=5000&signature=efa656aaa89df26cd5dea234b35216bd9572d1ec4b5a5168dea1589ca7188b9a
+2026-02-20 21:43:09 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-02-20 21:43:10 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771603989518&recvWindow=5000&signature=efa656aaa89df26cd5dea234b35216bd9572d1ec4b5a5168dea1589ca7188b9a HTTP/1.1" 400 100
+2026-02-20 21:43:10 - bot.client - DEBUG - Response status: 400
+2026-02-20 21:43:10 - bot.client - ERROR - API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-20 21:43:10 - bot.orders - ERROR - Order placement failed: API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-20 21:43:10 - order_logger - ERROR - Order placement failed: API error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-20 21:43:10 - root - ERROR - Critical error: 'charmap' codec can't encode character '\u2717' in position 2: character maps to <undefined>
+2026-02-20 21:45:08 - root - INFO - ============================================================
+2026-02-20 21:45:08 - root - INFO - Trading Bot CLI Started
+2026-02-20 21:45:08 - root - INFO - ============================================================
+2026-02-20 21:45:14 - bot.client - INFO - Binance client initialised. Base URL: https://testnet.binancefuture.com
+2026-02-20 21:45:14 - bot.validators - DEBUG - Order type validated: MARKET
+2026-02-20 21:45:14 - bot.validators - DEBUG - Symbol validated: BTCUSDT
+2026-02-20 21:45:14 - bot.validators - DEBUG - Side validated: BUY
+2026-02-20 21:45:14 - bot.validators - DEBUG - Quantity validated: 0.002
+2026-02-20 21:45:14 - bot.orders - INFO - Order validation passed: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.002, 'price': None}
+2026-02-20 21:45:14 - bot.client - INFO - Placing MARKET BUY order: BTCUSDT × 0.002
+2026-02-20 21:45:14 - bot.client - DEBUG - Order parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-20 21:45:14 - bot.client - DEBUG - POST request to: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.002&timestamp=1771604114739&recvWindow=5000&signature=f6dbc97a6c49beeeabf8f0a5ee9dbadc2fd980a4eff6a473bf4ae25333f8b0cc
+2026-02-20 21:45:14 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-02-20 21:45:15 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.002&timestamp=1771604114739&recvWindow=5000&signature=f6dbc97a6c49beeeabf8f0a5ee9dbadc2fd980a4eff6a473bf4ae25333f8b0cc HTTP/1.1" 200 None
+2026-02-20 21:45:15 - bot.client - DEBUG - Response status: 200
+2026-02-20 21:45:15 - bot.client - DEBUG - Successful response received
+2026-02-20 21:45:15 - bot.client - INFO - Order placed successfully. ID: 12419984251
+2026-02-20 21:45:15 - order_logger - INFO - ORDER PLACED | Summary: {'orderId': 12419984251, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'NEW', 'quantity': '0.002', 'executed_quantity': '0.000', 'average_price': '0.00', 'price': '0.00', 'timestamp': '2026-02-20T16:15:15.379423+00:00'}
+2026-02-20 21:45:15 - order_logger - DEBUG - Full API Response: {'orderId': 12419984251, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Aiw85mcMcnGroYRm5l0Q40', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771604115581}
+2026-02-20 21:45:15 - root - INFO - Order placed successfully: 12419984251
+2026-02-20 21:45:34 - root - INFO - ============================================================
+2026-02-20 21:45:34 - root - INFO - Trading Bot CLI Started
+2026-02-20 21:45:34 - root - INFO - ============================================================
+2026-02-20 21:45:42 - bot.client - INFO - Binance client initialised. Base URL: https://testnet.binancefuture.com
+2026-02-20 21:45:42 - bot.validators - DEBUG - Order type validated: LIMIT
+2026-02-20 21:45:42 - bot.validators - DEBUG - Symbol validated: BTCUSDT
+2026-02-20 21:45:42 - bot.validators - DEBUG - Side validated: SELL
+2026-02-20 21:45:42 - bot.validators - DEBUG - Quantity validated: 0.002
+2026-02-20 21:45:42 - bot.validators - DEBUG - Price validated: 80000.0
+2026-02-20 21:45:42 - bot.orders - INFO - Order validation passed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.002, 'price': 80000.0}
+2026-02-20 21:45:42 - bot.client - INFO - Placing LIMIT SELL order: BTCUSDT × 0.002
+2026-02-20 21:45:42 - bot.client - DEBUG - Order parameters: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'timeInForce': 'GTC', 'price': 80000.0}
+2026-02-20 21:45:42 - bot.client - DEBUG - POST request to: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.002&timeInForce=GTC&price=80000.0&timestamp=1771604142080&recvWindow=5000&signature=4f72ae1ec8ae7621ca6bdd0e5b562be8ff57b78591ddd5043d960cf0df8adb1c
+2026-02-20 21:45:42 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-02-20 21:45:42 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.002&timeInForce=GTC&price=80000.0&timestamp=1771604142080&recvWindow=5000&signature=4f72ae1ec8ae7621ca6bdd0e5b562be8ff57b78591ddd5043d960cf0df8adb1c HTTP/1.1" 200 None
+2026-02-20 21:45:42 - bot.client - DEBUG - Response status: 200
+2026-02-20 21:45:42 - bot.client - DEBUG - Successful response received
+2026-02-20 21:45:42 - bot.client - INFO - Order placed successfully. ID: 12419991935
+2026-02-20 21:45:42 - order_logger - INFO - ORDER PLACED | Summary: {'orderId': 12419991935, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'quantity': '0.002', 'executed_quantity': '0.000', 'average_price': '0.00', 'price': '80000.00', 'timestamp': '2026-02-20T16:15:42.767275+00:00'}
+2026-02-20 21:45:42 - order_logger - DEBUG - Full API Response: {'orderId': 12419991935, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '8AAn4DT4YYc8Ctx6rvruDM', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771604142931}
+2026-02-20 21:45:42 - root - INFO - Order placed successfully: 12419991935
+2026-02-20 21:45:52 - root - INFO - ============================================================
+2026-02-20 21:45:52 - root - INFO - Trading Bot CLI Started
+2026-02-20 21:45:52 - root - INFO - ============================================================
+2026-02-20 21:45:52 - bot.client - INFO - Binance client initialised. Base URL: https://testnet.binancefuture.com
+2026-02-20 21:45:52 - bot.client - INFO - Fetching order status: 12419991935
+2026-02-20 21:45:52 - bot.client - DEBUG - GET request to: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&orderId=12419991935&timestamp=1771604152986&recvWindow=5000&signature=a7a380a294fd3fcac14618de36218afb26c86f2e4fa59cc25638087aa3b8bfc7
+2026-02-20 21:45:52 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-02-20 21:45:53 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "GET /fapi/v1/order?symbol=BTCUSDT&orderId=12419991935&timestamp=1771604152986&recvWindow=5000&signature=a7a380a294fd3fcac14618de36218afb26c86f2e4fa59cc25638087aa3b8bfc7 HTTP/1.1" 200 None
+2026-02-20 21:45:53 - bot.client - DEBUG - Response status: 200
+2026-02-20 21:45:53 - bot.client - DEBUG - Successful response received
